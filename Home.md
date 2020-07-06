@@ -8,5 +8,5 @@ Ghawady, Indah, Waneya.
 # Kaggle Link
 https://www.kaggle.com/c/whodunnit/overview
 
-# Jupyter Notebook and Project Report is attached.
+Jupyter Notebook and Project Report is attached.
 
